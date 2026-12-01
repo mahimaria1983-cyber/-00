@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<title>KAIZEN HOSTING</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="#"><span class="mark">K</span><span>KAIZEN <small>HOSTING</small></span></a><span class="tag">BEDROCK EDITION</span></header>
+<main>
+<section class="hero">
+  <p class="eyebrow">YOUR WORLD STARTS HERE</p>
+  <h1>اصنع عالمك.<br><em>والعب بطريقتك.</em></h1>
+  <p class="sub">لوحة تحكم KAIZEN لاستضافة وإدارة سيرفر Minecraft Bedrock.</p>
+</section>
+<section id="login" class="panel login">
+  <h2>تسجيل الدخول</h2><p class="muted">لوحة الإدارة الخاصة بك</p>
+  <form id="loginForm"><label for="password">كلمة المرور</label><input id="password" type="password" autocomplete="current-password" required><button class="primary">دخول إلى اللوحة</button></form>
+  <p id="loginMsg" class="message"></p>
+</section>
+<section id="dashboard" class="hidden">
+  <div class="dash-head"><div><p class="eyebrow">CONTROL CENTER</p><h2>لوحة التحكم</h2></div><button id="logout" class="ghost">تسجيل الخروج</button></div>
+  <div class="panel server">
+    <div class="server-title"><div><span class="cube">▦</span><div><h3>KAIZEN BEDROCK</h3><p class="muted">Minecraft Bedrock Dedicated Server</p></div></div><span id="state" class="state">جارٍ التحقق...</span></div>
+    <div class="address"><div><small>عنوان السيرفر</small><strong id="address">—</strong></div><div><small>PORT</small><strong id="port">19132</strong></div><button id="copy" class="ghost">نسخ IP</button></div>
+    <div class="actions"><button data-signal="start" class="primary">▶ تشغيل</button><button data-signal="restart" class="secondary">↻ إعادة تشغيل</button><button data-signal="stop" class="danger">■ إيقاف</button></div>
+    <div class="stats"><div><small>CPU</small><strong id="cpu">—</strong></div><div><small>RAM</small><strong id="ram">—</strong></div><div><small>الحالة</small><strong id="statusText">—</strong></div></div>
+    <p id="notice" class="message">اربط لوحة Pterodactyl لإرسال أوامر حقيقية.</p>
+  </div>
+  <div class="note"><strong>معلومة:</strong> هذه النسخة تتحكم بسيرفر موجود مسبقاً في Pterodactyl. إنشاء سيرفرات جديدة للمستخدمين يحتاج إعداد خادم استضافة (Node/Wings) وصلاحيات إدارية آمنة.</div>
+</section>
+</main>
+<footer>KAIZEN HOSTING <span>•</span> BUILD YOUR WORLD</footer>
+<script src="/app.js"></script>
+</body></html>
